@@ -1,0 +1,19 @@
+https://console.neon.tech/app/projects/polished-shape-19443538/branches/br-young-mud-b2y2a2da/databases?database=inss_beneficios
+
+https://dashboard.render.com/web/srv-da7kusoae00c73djsc30/deploys/dep-da7l3jhsrm7s73evd79g?r=2026-08-26%4020%3A50%3A26%7E2026-08-26%4020%3A53%3A26
+
+https://render.com/docs/troubleshooting-deploys
+
+https://vercel.com/new
+
+
+
+URL GIT
+https://github.com/edvilla/inss-fiap-eden
+
+NEO:
+NEON-DB
+postgresql://neondb_owner:npg_Z2OvXIfMh6Hk@ep-cold-dust-b2po8tvu-pooler.c-6.eu-central-1.aws.neon.tech/neondb?sslmode=require&channel_binding=require
+BENEFICIOS
+postgresql://neondb_owner:npg_Z2OvXIfMh6Hk@ep-cold-dust-b2po8tvu-pooler.c-6.eu-central-1.aws.neon.tech/inss_beneficios?sslmode=require&channel_binding=require
+
